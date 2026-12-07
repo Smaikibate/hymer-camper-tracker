@@ -1,0 +1,10 @@
+{
+  "name": "Кампер Hymer C494 Трекер",
+  "short_name": "Кампер Трекер",
+  "description": "Дефекти, модификации и поддръжка за Hymer C494",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e293b",
+  "orientation": "portrait"
+}
